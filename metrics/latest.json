@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-23",
+  "snapshot_date": "2026-11-30",
   "tools": [
     {
       "name": "adguard-cli",
@@ -7,28 +7,28 @@
       "stars": 3,
       "forks": 0,
       "created_at": "2026-04-04",
-      "downloads_total": 292,
-      "downloads_install": 198,
+      "downloads_total": 298,
+      "downloads_install": 203,
       "by_os": {
         "macOS": 83,
-        "Linux": 92,
-        "Windows": 23
+        "Linux": 96,
+        "Windows": 24
       },
       "by_arch": {
-        "amd64": 120,
-        "arm64": 78
+        "amd64": 121,
+        "arm64": 82
       },
       "by_type": {
-        "archive": 198,
+        "archive": 203,
         "sbom": 35,
-        "checksum": 52,
+        "checksum": 53,
         "signature": 7
       },
       "versions": [
         {
           "tag": "v0.1.0",
           "date": "2026-04-04",
-          "downloads": 26
+          "downloads": 27
         },
         {
           "tag": "v0.2.0",
@@ -93,7 +93,7 @@
         {
           "tag": "v0.5.4",
           "date": "2026-09-22",
-          "downloads": 14
+          "downloads": 15
         },
         {
           "tag": "v0.5.5",
@@ -118,16 +118,28 @@
         {
           "tag": "v0.5.9",
           "date": "2026-11-16",
-          "downloads": 9
+          "downloads": 12
         }
       ],
       "traffic": {
-        "views_count": 0,
-        "views_uniques": 0,
-        "clones_count": 139,
-        "clones_uniques": 66,
-        "referrers": [],
-        "paths": []
+        "views_count": 2,
+        "views_uniques": 2,
+        "clones_count": 78,
+        "clones_uniques": 45,
+        "referrers": [
+          {
+            "referrer": "scoop.sh",
+            "count": 1,
+            "uniques": 1
+          }
+        ],
+        "paths": [
+          {
+            "path": "/jjuanrivvera/adguard-cli",
+            "count": 2,
+            "uniques": 2
+          }
+        ]
       }
     },
     {
@@ -136,22 +148,22 @@
       "stars": 2,
       "forks": 0,
       "created_at": "2026-06-06",
-      "downloads_total": 893,
-      "downloads_install": 582,
+      "downloads_total": 896,
+      "downloads_install": 585,
       "by_os": {
         "macOS": 123,
-        "Linux": 410,
-        "Windows": 49
+        "Linux": 412,
+        "Windows": 50
       },
       "by_arch": {
-        "amd64": 350,
-        "arm64": 232
+        "amd64": 351,
+        "arm64": 234
       },
       "by_type": {
-        "archive": 362,
+        "archive": 364,
         "sbom": 150,
         "apk": 82,
-        "deb": 62,
+        "deb": 63,
         "rpm": 76,
         "checksum": 88,
         "signature": 70,
@@ -241,7 +253,7 @@
         {
           "tag": "v0.7.1",
           "date": "2026-06-10",
-          "downloads": 67
+          "downloads": 68
         },
         {
           "tag": "v0.9.2",
@@ -306,7 +318,7 @@
         {
           "tag": "v0.10.2",
           "date": "2026-09-19",
-          "downloads": 17
+          "downloads": 19
         },
         {
           "tag": "v0.11.0",
@@ -350,15 +362,15 @@
         }
       ],
       "traffic": {
-        "views_count": 22,
-        "views_uniques": 19,
-        "clones_count": 295,
-        "clones_uniques": 135,
+        "views_count": 24,
+        "views_uniques": 21,
+        "clones_count": 193,
+        "clones_uniques": 99,
         "referrers": [
           {
             "referrer": "github.com",
-            "count": 2,
-            "uniques": 2
+            "count": 3,
+            "uniques": 3
           },
           {
             "referrer": "Bing",
@@ -369,8 +381,8 @@
         "paths": [
           {
             "path": "/jjuanrivvera/alegra-cli",
-            "count": 8,
-            "uniques": 8
+            "count": 10,
+            "uniques": 10
           },
           {
             "path": "/jjuanrivvera/alegra-cli/actions/workflows/ci.yml",
@@ -388,7 +400,7 @@
             "uniques": 1
           },
           {
-            "path": "/jjuanrivvera/alegra-cli/blob/3a15406e/docs/reference/errors.md",
+            "path": "/jjuanrivvera/alegra-cli/blob/main/AGENTS.md",
             "count": 1,
             "uniques": 1
           }
@@ -398,22 +410,22 @@
     {
       "name": "atlassian-cli",
       "binary": "atlassian",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "created_at": "2026-07-27",
-      "downloads_total": 436,
-      "downloads_install": 279,
+      "downloads_total": 437,
+      "downloads_install": 280,
       "by_os": {
-        "macOS": 73,
+        "macOS": 74,
         "Linux": 188,
         "Windows": 18
       },
       "by_arch": {
         "amd64": 163,
-        "arm64": 116
+        "arm64": 117
       },
       "by_type": {
-        "archive": 189,
+        "archive": 190,
         "sbom": 75,
         "apk": 30,
         "deb": 30,
@@ -495,46 +507,41 @@
         {
           "tag": "v0.4.6",
           "date": "2026-11-16",
-          "downloads": 15
+          "downloads": 16
         }
       ],
       "traffic": {
-        "views_count": 51,
-        "views_uniques": 44,
-        "clones_count": 179,
-        "clones_uniques": 80,
+        "views_count": 9,
+        "views_uniques": 4,
+        "clones_count": 78,
+        "clones_uniques": 42,
         "referrers": [
           {
             "referrer": "Google",
-            "count": 3,
+            "count": 4,
             "uniques": 3
           }
         ],
         "paths": [
           {
-            "path": "/jjuanrivvera/atlassian-cli/compare/v0.1.0...v0.1.1",
-            "count": 6,
-            "uniques": 6
+            "path": "/jjuanrivvera/atlassian-cli",
+            "count": 5,
+            "uniques": 4
           },
           {
-            "path": "/jjuanrivvera/atlassian-cli/actions/workflows/ci.yml",
-            "count": 5,
-            "uniques": 5
+            "path": "/jjuanrivvera/atlassian-cli/commits/main",
+            "count": 2,
+            "uniques": 1
           },
           {
-            "path": "/jjuanrivvera/atlassian-cli/compare/v0.1.1...v0.2.0",
-            "count": 5,
-            "uniques": 5
+            "path": "/jjuanrivvera/atlassian-cli/issues",
+            "count": 1,
+            "uniques": 1
           },
           {
-            "path": "/jjuanrivvera/atlassian-cli/compare/v0.2.0...v0.2.1",
-            "count": 5,
-            "uniques": 5
-          },
-          {
-            "path": "/jjuanrivvera/atlassian-cli/compare/v0.2.1...v0.2.2",
-            "count": 5,
-            "uniques": 5
+            "path": "/jjuanrivvera/atlassian-cli/releases",
+            "count": 1,
+            "uniques": 1
           }
         ]
       }
@@ -545,22 +552,22 @@
       "stars": 21,
       "forks": 4,
       "created_at": "2026-01-09",
-      "downloads_total": 4623,
-      "downloads_install": 2495,
+      "downloads_total": 4894,
+      "downloads_install": 2645,
       "by_os": {
-        "macOS": 592,
-        "Linux": 1494,
-        "Windows": 409
+        "macOS": 616,
+        "Linux": 1588,
+        "Windows": 441
       },
       "by_arch": {
-        "amd64": 1572,
-        "arm64": 923
+        "amd64": 1685,
+        "arm64": 960
       },
       "by_type": {
-        "archive": 2495,
-        "checksum": 1821,
-        "sbom": 187,
-        "signature": 98,
+        "archive": 2645,
+        "checksum": 1935,
+        "sbom": 192,
+        "signature": 100,
         "install.sh": 22
       },
       "versions": [
@@ -632,7 +639,7 @@
         {
           "tag": "v1.5.3",
           "date": "2026-01-15",
-          "downloads": 25
+          "downloads": 26
         },
         {
           "tag": "v1.6.1",
@@ -767,34 +774,39 @@
         {
           "tag": "v1.15.7",
           "date": "2026-11-11",
-          "downloads": 273
+          "downloads": 275
         },
         {
           "tag": "v1.15.8",
           "date": "2026-11-18",
-          "downloads": 141
+          "downloads": 197
+        },
+        {
+          "tag": "v1.15.9",
+          "date": "2026-11-25",
+          "downloads": 91
         }
       ],
       "traffic": {
-        "views_count": 70,
-        "views_uniques": 54,
-        "clones_count": 1226,
-        "clones_uniques": 175,
+        "views_count": 82,
+        "views_uniques": 45,
+        "clones_count": 1050,
+        "clones_uniques": 153,
         "referrers": [
           {
             "referrer": "Google",
-            "count": 27,
-            "uniques": 25
+            "count": 24,
+            "uniques": 20
+          },
+          {
+            "referrer": "github.com",
+            "count": 4,
+            "uniques": 2
           },
           {
             "referrer": "jjuanrivvera.github.io",
-            "count": 5,
-            "uniques": 4
-          },
-          {
-            "referrer": "teams.public.onecdn.static.microsoft",
             "count": 2,
-            "uniques": 2
+            "uniques": 1
           },
           {
             "referrer": "Bing",
@@ -802,7 +814,12 @@
             "uniques": 1
           },
           {
-            "referrer": "github.com",
+            "referrer": "search.brave.com",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "referrer": "teams.public.onecdn.static.microsoft",
             "count": 1,
             "uniques": 1
           }
@@ -810,27 +827,27 @@
         "paths": [
           {
             "path": "/jjuanrivvera/canvas-cli",
-            "count": 51,
-            "uniques": 46
+            "count": 50,
+            "uniques": 39
           },
           {
-            "path": "/jjuanrivvera/canvas-cli/releases",
-            "count": 4,
-            "uniques": 3
+            "path": "/jjuanrivvera/canvas-cli/commits/main",
+            "count": 10,
+            "uniques": 1
           },
           {
-            "path": "/jjuanrivvera/canvas-cli/tree/main/.claude-plugin",
+            "path": "/jjuanrivvera/canvas-cli/blob/main/CLAUDE.md",
             "count": 2,
             "uniques": 2
           },
           {
-            "path": "/jjuanrivvera/canvas-cli/tree/main/skills/canvas-cli",
+            "path": "/jjuanrivvera/canvas-cli/blob/main/skills/canvas-cli/SKILL.md",
             "count": 2,
             "uniques": 2
           },
           {
-            "path": "/jjuanrivvera/canvas-cli/blob/main/Dockerfile",
-            "count": 1,
+            "path": "/jjuanrivvera/canvas-cli/blob/main/go.mod",
+            "count": 2,
             "uniques": 1
           }
         ]
@@ -970,24 +987,12 @@
         }
       ],
       "traffic": {
-        "views_count": 1,
-        "views_uniques": 1,
-        "clones_count": 178,
-        "clones_uniques": 84,
-        "referrers": [
-          {
-            "referrer": "protodex.io",
-            "count": 1,
-            "uniques": 1
-          }
-        ],
-        "paths": [
-          {
-            "path": "/jjuanrivvera/garminctl",
-            "count": 1,
-            "uniques": 1
-          }
-        ]
+        "views_count": 0,
+        "views_uniques": 0,
+        "clones_count": 79,
+        "clones_uniques": 43,
+        "referrers": [],
+        "paths": []
       }
     },
     {
@@ -1069,39 +1074,12 @@
         }
       ],
       "traffic": {
-        "views_count": 14,
-        "views_uniques": 10,
-        "clones_count": 199,
-        "clones_uniques": 95,
-        "referrers": [
-          {
-            "referrer": "Google",
-            "count": 1,
-            "uniques": 1
-          }
-        ],
-        "paths": [
-          {
-            "path": "/jjuanrivvera/linkedin-cli/actions/workflows/ci.yml",
-            "count": 5,
-            "uniques": 5
-          },
-          {
-            "path": "/jjuanrivvera/linkedin-cli/releases/tag/v0.1.7",
-            "count": 5,
-            "uniques": 4
-          },
-          {
-            "path": "/jjuanrivvera/linkedin-cli",
-            "count": 3,
-            "uniques": 2
-          },
-          {
-            "path": "/jjuanrivvera/linkedin-cli/pulls",
-            "count": 1,
-            "uniques": 1
-          }
-        ]
+        "views_count": 0,
+        "views_uniques": 0,
+        "clones_count": 107,
+        "clones_uniques": 55,
+        "referrers": [],
+        "paths": []
       }
     },
     {
@@ -1213,28 +1191,23 @@
         }
       ],
       "traffic": {
-        "views_count": 13,
-        "views_uniques": 10,
-        "clones_count": 164,
-        "clones_uniques": 67,
+        "views_count": 7,
+        "views_uniques": 7,
+        "clones_count": 76,
+        "clones_uniques": 37,
         "referrers": [
           {
-            "referrer": "github.com",
-            "count": 2,
-            "uniques": 2
+            "referrer": "Google",
+            "count": 1,
+            "uniques": 1
           },
           {
-            "referrer": "Google",
-            "count": 2,
+            "referrer": "github.com",
+            "count": 1,
             "uniques": 1
           }
         ],
         "paths": [
-          {
-            "path": "/jjuanrivvera/lemon-squeezy-cli",
-            "count": 5,
-            "uniques": 4
-          },
           {
             "path": "/jjuanrivvera/lemon-squeezy-cli/releases/tag/v0.3.9",
             "count": 3,
@@ -1246,7 +1219,7 @@
             "uniques": 2
           },
           {
-            "path": "/jjuanrivvera/lemon-squeezy-cli/blob/main/skills/lsqueezy-cli/SKILL.md",
+            "path": "/jjuanrivvera/lemon-squeezy-cli",
             "count": 1,
             "uniques": 1
           },
@@ -1264,21 +1237,21 @@
       "stars": 0,
       "forks": 0,
       "created_at": "2026-07-18",
-      "downloads_total": 256,
-      "downloads_install": 187,
+      "downloads_total": 261,
+      "downloads_install": 190,
       "by_os": {
         "macOS": 31,
-        "Linux": 73,
-        "Windows": 83
+        "Linux": 75,
+        "Windows": 84
       },
       "by_arch": {
-        "amd64": 134,
-        "arm64": 53
+        "amd64": 136,
+        "arm64": 54
       },
       "by_type": {
-        "checksum": 27,
+        "checksum": 29,
         "signature": 7,
-        "archive": 144,
+        "archive": 147,
         "sbom": 35,
         "apk": 14,
         "deb": 15,
@@ -1293,7 +1266,7 @@
         {
           "tag": "v0.1.1",
           "date": "2026-07-30",
-          "downloads": 90
+          "downloads": 91
         },
         {
           "tag": "v0.1.2",
@@ -1318,20 +1291,20 @@
         {
           "tag": "v0.1.6",
           "date": "2026-11-11",
-          "downloads": 16
+          "downloads": 18
         }
       ],
       "traffic": {
-        "views_count": 1,
-        "views_uniques": 1,
-        "clones_count": 97,
-        "clones_uniques": 50,
+        "views_count": 4,
+        "views_uniques": 3,
+        "clones_count": 43,
+        "clones_uniques": 24,
         "referrers": [],
         "paths": [
           {
             "path": "/jjuanrivvera/ms365-cli",
-            "count": 1,
-            "uniques": 1
+            "count": 4,
+            "uniques": 3
           }
         ]
       }
@@ -1465,16 +1438,22 @@
         }
       ],
       "traffic": {
-        "views_count": 13,
-        "views_uniques": 11,
-        "clones_count": 291,
-        "clones_uniques": 107,
-        "referrers": [],
+        "views_count": 16,
+        "views_uniques": 13,
+        "clones_count": 118,
+        "clones_uniques": 57,
+        "referrers": [
+          {
+            "referrer": "Google",
+            "count": 2,
+            "uniques": 1
+          }
+        ],
         "paths": [
           {
             "path": "/jjuanrivvera/n8n-cli",
-            "count": 5,
-            "uniques": 5
+            "count": 6,
+            "uniques": 6
           },
           {
             "path": "/jjuanrivvera/n8n-cli/actions/workflows/ci.yml",
@@ -1485,6 +1464,11 @@
             "path": "/jjuanrivvera/n8n-cli/releases/tag/v0.6.10",
             "count": 4,
             "uniques": 4
+          },
+          {
+            "path": "/jjuanrivvera/n8n-cli/blob/main/docs/getting-started.md",
+            "count": 2,
+            "uniques": 1
           }
         ]
       }
@@ -1563,41 +1547,35 @@
         }
       ],
       "traffic": {
-        "views_count": 1,
-        "views_uniques": 1,
-        "clones_count": 111,
-        "clones_uniques": 50,
+        "views_count": 0,
+        "views_uniques": 0,
+        "clones_count": 57,
+        "clones_uniques": 25,
         "referrers": [],
-        "paths": [
-          {
-            "path": "/jjuanrivvera/remoteok-cli/blob/v0.1.1/AGENTS.md",
-            "count": 1,
-            "uniques": 1
-          }
-        ]
+        "paths": []
       }
     },
     {
       "name": "slackctl",
       "binary": "slackctl",
-      "stars": 2,
+      "stars": 4,
       "forks": 0,
       "created_at": "2026-07-06",
-      "downloads_total": 608,
-      "downloads_install": 397,
+      "downloads_total": 682,
+      "downloads_install": 464,
       "by_os": {
-        "macOS": 77,
-        "Linux": 299,
+        "macOS": 79,
+        "Linux": 364,
         "Windows": 21
       },
       "by_arch": {
-        "amd64": 254,
-        "arm64": 143
+        "amd64": 319,
+        "arm64": 145
       },
       "by_type": {
-        "checksum": 85,
+        "checksum": 92,
         "signature": 21,
-        "archive": 271,
+        "archive": 338,
         "sbom": 105,
         "apk": 42,
         "deb": 42,
@@ -1692,7 +1670,7 @@
         {
           "tag": "v0.4.11",
           "date": "2026-10-27",
-          "downloads": 25
+          "downloads": 31
         },
         {
           "tag": "v0.4.12",
@@ -1702,44 +1680,44 @@
         {
           "tag": "v0.4.13",
           "date": "2026-11-11",
-          "downloads": 84
+          "downloads": 143
         },
         {
           "tag": "v0.4.14",
           "date": "2026-11-17",
-          "downloads": 14
+          "downloads": 16
         }
       ],
       "traffic": {
         "views_count": 11,
         "views_uniques": 8,
-        "clones_count": 160,
-        "clones_uniques": 73,
+        "clones_count": 76,
+        "clones_uniques": 43,
         "referrers": [
           {
             "referrer": "Google",
-            "count": 6,
-            "uniques": 5
-          },
-          {
-            "referrer": "teams.public.onecdn.static.microsoft",
-            "count": 1,
-            "uniques": 1
+            "count": 5,
+            "uniques": 4
           }
         ],
         "paths": [
           {
             "path": "/jjuanrivvera/slackctl",
-            "count": 6,
-            "uniques": 5
+            "count": 7,
+            "uniques": 7
           },
           {
             "path": "/jjuanrivvera/slackctl/blob/main/README.md",
-            "count": 4,
-            "uniques": 3
+            "count": 2,
+            "uniques": 1
           },
           {
-            "path": "/jjuanrivvera/slackctl/tree/main",
+            "path": "/jjuanrivvera/slackctl/tree/main/commands",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/jjuanrivvera/slackctl/tree/v0.4.14",
             "count": 1,
             "uniques": 1
           }
@@ -1752,21 +1730,21 @@
       "stars": 2,
       "forks": 0,
       "created_at": "2026-06-29",
-      "downloads_total": 634,
-      "downloads_install": 380,
+      "downloads_total": 636,
+      "downloads_install": 381,
       "by_os": {
-        "macOS": 79,
+        "macOS": 80,
         "Linux": 276,
         "Windows": 25
       },
       "by_arch": {
         "amd64": 229,
-        "arm64": 151
+        "arm64": 152
       },
       "by_type": {
-        "checksum": 107,
+        "checksum": 108,
         "signature": 26,
-        "archive": 233,
+        "archive": 234,
         "sbom": 121,
         "apk": 49,
         "deb": 49,
@@ -1886,34 +1864,18 @@
         {
           "tag": "v0.6.3",
           "date": "2026-11-16",
-          "downloads": 13
+          "downloads": 14
         }
       ],
       "traffic": {
-        "views_count": 20,
-        "views_uniques": 19,
-        "clones_count": 199,
-        "clones_uniques": 79,
-        "referrers": [
-          {
-            "referrer": "Google",
-            "count": 2,
-            "uniques": 1
-          }
-        ],
+        "views_count": 14,
+        "views_uniques": 13,
+        "clones_count": 99,
+        "clones_uniques": 44,
+        "referrers": [],
         "paths": [
           {
-            "path": "/jjuanrivvera/tgctl/releases/tag/v0.6.1",
-            "count": 5,
-            "uniques": 5
-          },
-          {
             "path": "/jjuanrivvera/tgctl",
-            "count": 5,
-            "uniques": 4
-          },
-          {
-            "path": "/jjuanrivvera/tgctl/actions/workflows/ci.yml",
             "count": 4,
             "uniques": 4
           },
@@ -1924,6 +1886,16 @@
           },
           {
             "path": "/jjuanrivvera/tgctl/blob/626549d39409101377c387a8d9769814beee24e1/docs/commands/tgctl_config_path.md",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/jjuanrivvera/tgctl/blob/626549d39409101377c387a8d9769814beee24e1/docs/commands/tgctl_invite.md",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/jjuanrivvera/tgctl/blob/626549d39409101377c387a8d9769814beee24e1/docs/commands/tgctl_media_voice.md",
             "count": 1,
             "uniques": 1
           }
@@ -2006,8 +1978,8 @@
       "traffic": {
         "views_count": 0,
         "views_uniques": 0,
-        "clones_count": 106,
-        "clones_uniques": 50,
+        "clones_count": 60,
+        "clones_uniques": 30,
         "referrers": [],
         "paths": []
       }
@@ -2106,32 +2078,27 @@
         }
       ],
       "traffic": {
-        "views_count": 11,
-        "views_uniques": 7,
-        "clones_count": 202,
-        "clones_uniques": 89,
+        "views_count": 3,
+        "views_uniques": 2,
+        "clones_count": 82,
+        "clones_uniques": 45,
         "referrers": [
           {
-            "referrer": "github.com",
-            "count": 4,
-            "uniques": 2
-          },
-          {
             "referrer": "Google",
-            "count": 2,
-            "uniques": 2
+            "count": 1,
+            "uniques": 1
           }
         ],
         "paths": [
           {
             "path": "/jjuanrivvera/waba-cli",
-            "count": 8,
-            "uniques": 5
+            "count": 1,
+            "uniques": 1
           },
           {
             "path": "/jjuanrivvera/waba-cli/blob/main/README.md",
-            "count": 2,
-            "uniques": 2
+            "count": 1,
+            "uniques": 1
           },
           {
             "path": "/jjuanrivvera/waba-cli/tree/main",
@@ -2242,18 +2209,12 @@
       "traffic": {
         "views_count": 1,
         "views_uniques": 1,
-        "clones_count": 105,
-        "clones_uniques": 52,
-        "referrers": [
-          {
-            "referrer": "github.com",
-            "count": 1,
-            "uniques": 1
-          }
-        ],
+        "clones_count": 45,
+        "clones_uniques": 26,
+        "referrers": [],
         "paths": [
           {
-            "path": "/jjuanrivvera/wootctl",
+            "path": "/jjuanrivvera/wootctl/blob/v0.2.0/docs/commands/cwctl_account.md",
             "count": 1,
             "uniques": 1
           }
