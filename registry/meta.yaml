@@ -3,6 +3,7 @@ binary: meta
 description: "Instagram, Facebook Pages, Messenger, and WhatsApp Business from one command line: publish, read, reply, and manage through Meta's Graph API."
 wraps: Meta Graph API
 repo: https://github.com/jjuanrivvera/meta-cli
+homepage: https://jjuanrivvera.github.io/meta-cli/
 author: jjuanrivvera
 install:
   brew: brew install jjuanrivvera/meta-cli/meta-cli
